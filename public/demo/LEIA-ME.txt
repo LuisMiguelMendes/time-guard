@@ -1,0 +1,5 @@
+Arquivos de exemplo do modo demonstração (/demo/wrapped).
+
+Coloque aqui as suas fotos, vídeos, áudios, músicas, capas e avatares
+nas subpastas e depois liste cada arquivo em src/lib/demoConfig.ts.
+Veja a seção "Modo demonstração" do README.md.
